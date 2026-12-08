@@ -4,62 +4,212 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>اولین سایت حرفه‌ای من</title>
+
+    <title>شرکت طراحی سایت</title>
+
+    <meta name="description"
+        content="شرکت طراحی سایت حرفه‌ای و فروشگاهی">
+
+    <meta name="author" content="My Website">
 
     <link rel="stylesheet" href="style.css">
+
     <script src="script.js" defer></script>
 </head>
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <body>
 
+    <!-- سربرگ سایت -->
     <header>
-        <h1>به سایت من خوش آمدید</h1>
-        <p>من در حال یادگیری طراحی سایت هستم.</p>
+
+        <h1>شرکت طراحی سایت</h1>
+
+        <!-- دکمه منوی موبایل -->
+        <button id="menuButton" type="button">
+            ☰ منو
+        </button>
+
+        <!-- منوی اصلی -->
+        <nav id="mainNav">
+
+            <a href="#home">خانه</a>
+            <a href="#about">درباره ما</a>
+            <a href="#services">خدمات</a>
+            <a href="#contact">تماس با ما</a>
+            <a href="#faq">سؤالات متداول</a>
+
+        </nav>
+
+        <!-- دکمه حالت شب -->
+        <button id="themeButton" type="button">
+            حالت شب
+        </button>
+
     </header>
 
-    <h2>مهارت‌های من</h2>
 
-    <ul>
-        <li>HTML</li>
-        <li>CSS</li>
-        <li>JavaScript</li>
-    </ul>
+    <!-- محتوای اصلی -->
+    <main>
 
-    <h2>خدمات من</h2>
+        <!-- خانه -->
+        <section id="home">
 
-    <div class="container">
+            <h2>به سایت ما خوش آمدید</h2>
 
-        <div class="card">
-            <h2>طراحی سایت</h2>
-            <p>ساخت سایت‌های زیبا و حرفه‌ای</p>
-            <button>مشاهده بیشتر</button>
-        </div>
+            <p>
+                ما وب سایت های حرفه ای طراحی می کنیم.
+            </p>
 
-        <div class="card">
-            <h2>طراحی فروشگاه</h2>
-            <p>ساخت فروشگاه اینترنتی</p>
-            <button>مشاهده بیشتر</button>
-        </div>
+            <button id="welcomeButton" type="button">
+                بیشتر بدانید
+            </button>
 
-        <div class="card">
-            <h2>طراحی شرکتی</h2>
-            <p>ساخت سایت برای شرکت‌ها</p>
-            <button>مشاهده بیشتر</button>
-        </div>
+            <p id="welcomeMessage"></p>
 
-    </div>
+            <button id="infoButton" type="button">
+                نمایش اطلاعات
+            </button>
 
-    <h2>عکس سایت من</h2>
-    <img src="myphoto.jpg" alt="عکس سایت من" width="300">
+            <p id="info" hidden>
+                این سایت با HTML و CSS و JavaScript ساخته شده است.
+            </p>
 
-    <button onclick="showMessage()">کلیک کن</button>
+        </section>
+
+
+        <!-- درباره ما -->
+        <section id="about">
+
+            <h2>درباره ما</h2>
+
+            <p>
+                ما در زمینه طراحی سایت فعالیت می کنیم
+                و به کسب و کارها کمک می کنیم.
+            </p>
+
+        </section>
+
+
+        <!-- خدمات -->
+        <section id="services">
+
+            <h2>خدمات ما</h2>
+
+            <input
+                type="search"
+                id="serviceSearch"
+                placeholder="جست وجوی خدمات..."
+            >
+
+            <div class="container">
+
+                <div class="card">
+                    <h3>طراحی سایت</h3>
+                    <p>ساخت سایت حرفه ای</p>
+                </div>
+
+                <div class="card">
+                    <h3>فروشگاه اینترنتی</h3>
+                    <p>ساخت فروشگاه آنلاین</p>
+                </div>
+
+                <div class="card">
+                    <h3>سایت شرکتی</h3>
+                    <p>معرفی کسب و کار شما</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- تماس با ما -->
+        <section id="contact">
+
+            <h2>تماس با ما</h2>
+
+            <p>پیام خود را برای ما بنویسید.</p>
+
+            <form id="contactForm">
+
+                <input
+                    type="text"
+                    id="name"
+                    placeholder="نام شما"
+                    required
+                >
+
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="ایمیل شما"
+                    required
+                >
+
+                <textarea
+                    id="message"
+                    placeholder="پیام شما"
+                    required
+                ></textarea>
+
+                <button type="submit">
+                    ارسال پیام
+                </button>
+
+            </form>
+
+            <p id="formResult"></p>
+
+        </section>
+
+
+        <!-- سؤالات متداول -->
+        <section id="faq">
+
+            <h2>سؤالات متداول</h2>
+
+            <details>
+                <summary>
+                    طراحی سایت چقدر زمان می برد؟
+                </summary>
+
+                <p>
+                    زمان طراحی به امکانات سایت بستگی دارد.
+                </p>
+            </details>
+
+            <details>
+                <summary>
+                    آیا سایت روی موبایل هم کار می کند؟
+                </summary>
+                <p>
+                    بله، سایت ما واکنش گرا طراحی شده است.
+                </p>
+            </details>
+
+            <details>
+                <summary>
+                    آیا امکان تغییر سایت وجود دارد؟
+                </summary>
+
+                <p>
+                    بله، سایت را می توان به روزرسانی کرد.
+                </p>
+            </details>
+
+        </section>
+
+    </main>
+
+
+    <!-- پایین سایت -->
+    <footer>
+
+        <p>تمام حقوق محفوظ است.</p>
+
+        <p>ساخته شده با HTML و CSS و JavaScript</p>
+
+    </footer>
 
 </body>
-<h1 id="title">سلام به سایت من</h1>
-
-<button onclick="changeTitle()">تغییر عنوان</button>
 </html>
-<h2 id="number">0</h2>
-
-<button onclick="increase()">افزایش</button>
-<button onclick="decrease()">کاهش</button>
